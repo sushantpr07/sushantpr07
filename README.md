@@ -6,10 +6,10 @@
 
 Building privacy-focused mobile apps, AI-powered scheduling platforms, and interactive web experiences.
 
-[![GitHub](https://img.shields.io/badge/GitHub-sushantpr07-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sushantpr07)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sushantpr07.github.io-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sushantpr07.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sushant%20Prakash-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sushant-pr/)
-[![Location](https://img.shields.io/badge/Location-India-FF9933?style=for-the-badge)](https://github.com/sushantpr07)
-[![Status](https://img.shields.io/badge/Open%20to-Collaborations%20%26%20Opportunities-10B981?style=for-the-badge)](https://www.linkedin.com/in/sushant-pr/)
+[![GitHub](https://img.shields.io/badge/GitHub-sushantpr07-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sushantpr07)
+[![Status](https://img.shields.io/badge/Open%20to-Internships%20%26%20Collaborations-10B981?style=for-the-badge)](https://www.linkedin.com/in/sushant-pr/)
 
 </div>
 
@@ -17,6 +17,7 @@ Building privacy-focused mobile apps, AI-powered scheduling platforms, and inter
 
 ## 👨‍💻 About Me
 
+- 🎓 **Education:** B.Tech in Computer Science & Engineering (**Cybersecurity**) at **Jain University, Bengaluru**.
 - 📱 **Android Development:** Crafting modern Kotlin apps with strong focus on privacy, security, and clean UX (e.g., encrypted 1-on-1 communication & media utilities).
 - 🧠 **Full-Stack & AI Systems:** Building end-to-end platforms using **FastAPI, React, TypeScript, PostgreSQL, Docker**, and optimization engines like **Google OR-Tools**.
 - 🎨 **Interactive Web Experiences:** Exploring Web Audio, 3D visuals, and educational visualizations with **Three.js, Tone.js, WaveSurfer.js**, and modern CSS/JS.

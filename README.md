@@ -7,8 +7,9 @@
 Building privacy-focused mobile apps, AI-powered scheduling platforms, and interactive web experiences.
 
 [![GitHub](https://img.shields.io/badge/GitHub-sushantpr07-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sushantpr07)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sushant%20Prakash-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sushant-pr/)
 [![Location](https://img.shields.io/badge/Location-India-FF9933?style=for-the-badge)](https://github.com/sushantpr07)
-[![Status](https://img.shields.io/badge/Open%20to-Collaborations%20%26%20Opportunities-10B981?style=for-the-badge)](https://github.com/sushantpr07)
+[![Status](https://img.shields.io/badge/Open%20to-Collaborations%20%26%20Opportunities-10B981?style=for-the-badge)](https://www.linkedin.com/in/sushant-pr/)
 
 </div>
 
